@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi 👋, I'm Pavithra Ravichandran
 
-<!--
-**pavithraravichandran3105-sketch/pavithraravichandran3105-sketch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst | Business Data Analytics
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm an MBA graduate specialising in Business Data Analytics, with 2 years of experience in Operations Management.
+
+I enjoy working with data, discovering meaningful insights, and solving business problems through data analysis.
+
+## 🛠️ Technical Skills
+
+- **SQL:** PostgreSQL, MySQL
+- **Python:** Pandas, NumPy, Matplotlib
+- **Excel:** Pivot Tables, Advanced Formulas, Dashboards
+- **Power BI:** Data Visualizations and Reporting, DAX 
+- **Tableau:** Basic Data Visualization
+
+## 📊 Projects
+
+- Retail Sales Analysis
+- Supply Chain Analysis
+- Sales Prediction
+- Excel Sales Dashboard
+
+## 🎯 Career Goal
+
+To begin my career as a Data Analyst and grow into a Data Scientist.
+
+## 📫 Connect With Me
+
+- GitHub: https://github.com/pavithraravichandran3105-sketch
+- LinkedIn: https://www.linkedin.com/in/pavithrar3105/
+
