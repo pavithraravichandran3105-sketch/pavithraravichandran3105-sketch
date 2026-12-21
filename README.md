@@ -49,25 +49,14 @@ I believe that data is more than just numbers; every dataset has a story waiting
 
 ## 📂 Featured Projects
 
-### 1. 🛍️ Retail Sales Analysis
-Analysing retail sales data to identify customer purchasing behaviour, product performance, sales trends, and business insights.
+### 🛍️ Customer Shopping Behavior Analysis
 
-**Tools:** PostgreSQL, SQL, Excel
+Analysed 3,900 customer transactions using Python,
+PostgreSQL, SQL and Power BI to understand purchasing
+patterns, customer segmentation and subscription behaviour.
 
-### 2. 📦 Supply Chain Analysis
-Exploring inventory management, stock levels, reorder points, supplier lead times, and demand patterns to understand supply chain efficiency.
+[View Project](https://github.com/pavithraravichandran3105-sketch/Customer_behavior_Analysis)
 
-**Tools:** PostgreSQL, SQL, Excel
-
-### 3. 📈 Sales Prediction
-Exploring historical sales data and predictive modelling to understand sales patterns and forecast future performance.
-
-**Tools:** Python, Pandas, Machine Learning
-
-### 4. 📊 Excel Sales Dashboard
-Building interactive dashboards to track sales performance and communicate business insights through visualisations.
-
-**Tools:** Microsoft Excel, Pivot Tables, Charts
 
 ## 🎯 My Career Vision
 
