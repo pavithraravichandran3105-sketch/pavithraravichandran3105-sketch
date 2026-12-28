@@ -49,13 +49,19 @@ I believe that data is more than just numbers; every dataset has a story waiting
 
 ## 📂 Featured Projects
 
-### 🛍️ Customer Shopping Behavior Analysis
+### 🛍️ 1. Customer Shopping Behavior Analysis
 
 Analysed 3,900 customer transactions using Python,
 PostgreSQL, SQL and Power BI to understand purchasing
 patterns, customer segmentation and subscription behaviour.
 
 [View Project](https://github.com/pavithraravichandran3105-sketch/Customer_behavior_Analysis)
+
+### 🛒 2. Retail Sales Analysis
+
+Analysed 14,000 retail orders using Excel, PostgreSQL, Python, and Power BI to evaluate sales performance, profitability, product category trends, and customer purchasing behaviour.
+
+[View Project](https://github.com/pavithraravichandran3105-sketch/Retail-Sales-Analysis)
 
 
 ## 🎯 My Career Vision
