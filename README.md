@@ -63,6 +63,12 @@ Analysed 14,000 retail orders using Excel, PostgreSQL, Python, and Power BI to e
 
 [View Project](https://github.com/pavithraravichandran3105-sketch/Retail-Sales-Analysis)
 
+### 🍔 3. Food Delivery Operations & Delay Analysis
+
+Analysed 45,593+ food delivery records using Python, Pandas, NumPy, Matplotlib, and Seaborn to identify factors affecting delivery time, traffic impact, weather conditions, and operational delays.
+
+[View Project](https://github.com/pavithraravichandran3105-sketch/Food_Delivery_Time_Analysis)
+
 
 ## 🎯 My Career Vision
 
